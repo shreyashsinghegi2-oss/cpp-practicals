@@ -1,0 +1,7 @@
+id,date,type,category,amount_paise,note
+1,2026-11-01,income,Salary,5000000,November salary
+2,2026-11-10,income,Freelance,1250050,website project
+3,2026-11-02,expense,Rent,1500000,
+4,2026-11-05,expense,Food,620075,"groceries, dining"
+5,2026-11-12,expense,Travel,230000,
+6,2026-11-20,expense,Food,310025,
