@@ -1,0 +1,12 @@
+*.o
+practical-*/app
+alternatives/*/app
+*.csv.tmp
+practical-*/finance.csv
+practical-*/finance_demo.csv
+practical-*/selftest.csv
+practical-*/students.csv
+practical-*/position_demo.txt
+alternatives/*/books.csv
+alternatives/*/books_demo.csv
+alternatives/*/selftest.csv
